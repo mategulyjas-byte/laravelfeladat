@@ -1,0 +1,142 @@
+html,
+body {
+    height: 100%;
+}
+
+
+body {
+    background-image: url("background.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center center;
+    font-family: 'Caveat', cursive;
+}
+
+header {
+    margin: 20px;
+}
+
+#logo1 {
+    max-width: 200px;
+    border-radius: 100%;
+}
+
+.flag {
+    max-width: 70px;
+    max-height: 30px;
+    padding: 2px;
+}
+
+#angi {
+    display: block;
+    margin: auto;
+    margin-top: 50px;
+    margin-left: 330px;
+    max-width: 200px;
+    border-radius: 50%;
+}
+
+.navbar-nav .nav-link {
+    font-weight: bold;
+    font-size: larger;
+    margin: 10px;
+}
+
+#ora {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    font-weight: bold;
+    color: rgb(177, 103, 150);
+}
+
+.mainaside {
+    display: flex;
+    flex-direction: row !important;
+    gap: 20px;
+    min-height: 70%;
+    margin: 20px;
+
+}
+
+main {
+    width: 100%;
+    max-width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    margin-top: 0px;
+
+}
+
+aside {
+    max-width: 30%;
+    min-width: 300px;
+
+}
+
+footer {
+    text-align: center;
+
+}
+
+#angi {
+    max-width: 200px;
+    border-radius: 50%;
+}
+
+
+a {
+    text-decoration: none !important;
+    color: #9a19a5 !important;
+}
+
+a:hover,
+a:active {
+    text-decoration: none !important;
+    color: #3ea519 !important;
+}
+
+
+
+
+
+@media screen and (max-width:720px) {
+    .mainaside {
+        flex-direction: column !important;
+        margin: 20px;
+    }
+
+    aside {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    main h1, main h2, main h3{text-align: center;}
+
+    main{max-width: 100%;
+        }
+
+    header {
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #ora {
+        left: 20%;
+        right: 20%;
+        text-align: center;
+        top: -13px
+    }
+
+    #angi {
+        max-width: 100%;
+        margin-left: auto;
+    }
+}
