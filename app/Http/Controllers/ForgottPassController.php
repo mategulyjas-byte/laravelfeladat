@@ -51,7 +51,7 @@ class ForgottPassController extends Controller
     {
         $activuser = User::where('password_token', $password_token)->first();
 
-        if ($activuser) {
+        if ($activuser && $activuser->email_verified_at) {
             Auth::login($activuser);
             $activuser->password_token = Str::random(50);
             $activuser->save();
